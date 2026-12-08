@@ -3,7 +3,7 @@ module github.com/libtnb/chi-skeleton
 go 1.27.0
 
 require (
-	github.com/coder/websocket v1.8.15
+	github.com/coder/websocket v1.8.16
 	github.com/go-chi/chi/v5 v5.5.0
 	github.com/go-chi/cors v1.2.2
 	github.com/go-rio/migrate v0.14.0
