@@ -3,7 +3,7 @@ module github.com/libtnb/chi-skeleton
 go 1.27.0
 
 require (
-	github.com/coder/websocket v1.8.16
+	github.com/coder/websocket v1.8.17
 	github.com/go-chi/chi/v5 v5.5.0
 	github.com/go-chi/cors v1.2.2
 	github.com/go-rio/migrate v0.14.0
@@ -26,7 +26,7 @@ require (
 	github.com/libtnb/validator/contrib/openapi v0.3.1
 	github.com/libtnb/wire v0.3.0
 	github.com/samber/oops v1.23.2
-	github.com/urfave/cli/v3 v3.15.2
+	github.com/urfave/cli/v3 v3.16.0
 )
 
 require (
