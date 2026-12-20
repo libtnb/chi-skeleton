@@ -9,7 +9,7 @@ require (
 	github.com/go-rio/migrate v0.14.0
 	github.com/go-rio/rio v0.21.0
 	github.com/go-rio/sqlite v0.7.0
-	github.com/go-viper/mapstructure/v2 v2.5.0
+	github.com/go-viper/mapstructure/v2 v2.6.0
 	github.com/golang-cz/httplog v0.0.2
 	github.com/knadh/koanf/parsers/yaml v1.1.1
 	github.com/knadh/koanf/providers/env/v2 v2.0.2
